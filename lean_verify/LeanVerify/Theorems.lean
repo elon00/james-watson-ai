@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms james_watson_ai_curve_price_nonzero
+#print axioms james_watson_ai_unauthorized_disburse_rejected
+#print axioms james_watson_ai_over_reserve_disburse_rejected
+#print axioms james_watson_ai_disburse_conserves_reserve
+end LeanVerify
